@@ -13,7 +13,7 @@ The scripts reproduce the state-level health analyses: associations of predicted
 
 ## Data availability
 
-All input data are publicly available from the sources listed in the manuscript (Table S4). The merged state-week analysis table (`data/state_week.csv`) and the daily 1 km surface HCHO predictions are available upon request (see Contact).
+All input data are publicly available from the sources listed in the manuscript (Table S4). The merged state-week analysis table (`data/state_week.csv`) and the daily 1 km surface HCHO predictions are available upon request for paper reviewers (see Contact).
 
 ## Requirements
 
